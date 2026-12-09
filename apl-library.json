@@ -1,20 +1,20 @@
 {
-  "name": "torchinfo",
-  "package": "torchinfo",
-  "version": "1.0.0",
-  "title": "مكتبة torchinfo — مكتبة torchinfo للغة APL للغة APL",
-  "description": "مكتبة torchinfo للغة APL. كلمات عربية للغة APL تلف حزمة torchinfo.",
-  "entry": "torchinfo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torchinfo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torchinfo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torchinfo"
+ "name": "torchinfo",
+ "package": "torchinfo",
+ "version": "1.0.0",
+ "title": "مكتبة torchinfo للغة APL",
+ "description": "مكتبة torchinfo للغة APL. كلمات عربية للغة APL تلف حزمة torchinfo.",
+ "entry": "torchinfo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torchinfo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torchinfo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torchinfo"
 }
