@@ -3,7 +3,7 @@
  "package": "torchinfo",
  "version": "1.0.0",
  "title": "مكتبة torchinfo للغة APL",
- "description": "مكتبة torchinfo للغة APL. كلمات عربية للغة APL تلف حزمة torchinfo.",
+ "description": "ملخّص بنية نماذج PyTorch بأسماء عربية: الطبقات والأحجام.",
  "entry": "torchinfo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
